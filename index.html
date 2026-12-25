@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open me</title>
-<meta name="claude:search" content="Joke page: black screen with falling green zeros and ones and a glitching red YOU GOT HACKED message. Harmless prank, collects nothing.">
+<meta name="claude:search" content="Joke page: black screen with falling green zeros and ones and a glitching red YOU GOT HACKED message. Harmless prank, counts visits only.">
 <style>
 @media(prefers-reduced-motion:reduce){h1{animation:none!important}}
 html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:'Courier New',monospace}
@@ -46,6 +46,7 @@ const p=document.querySelector('p'),m='> we were watching you the whole time... 
 let n=0
 const chars=[...m]
 const t=setInterval(()=>{p.textContent=chars.slice(0,++n).join('');n>=chars.length&&clearInterval(t)},70)
+location.hash!=='#me'&&fetch('https://abacus.jasoncameron.dev/hit/pg9b8264b6ba4b/opens',{referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})
 </script>
 </body>
 </html>
